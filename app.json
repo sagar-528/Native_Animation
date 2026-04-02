@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Native_Animation",
-    "slug": "Native_Animation",
+    "name": "TwinAvatar",
+    "slug": "TwinAvatar",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.sagar528.Native_Animation"
+      "package": "com.sagar528.TwinAvatar"
     },
     "web": {
       "output": "static",
